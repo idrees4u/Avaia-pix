@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Avaia Pix</title>
+  <link rel="stylesheet" href="/static/css/style.css?v=1">
+  <link rel="stylesheet" href="/static/css/landing.css?v=1">
+  <script src="/static/js/landing.js?v=1" defer></script>
+</head>
+<body class="landing">
+  <header class="nav">
+    <a class="brand" href="/">Avaia <span class="accent">Pix &lt;/&gt;</span></a>
+    <div class="nav-actions">
+      <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme">
+        <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+      </button>
+      <a class="btn" href="/studio">Open studio</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-land">
+      <h1 id="greeting">Hey Anon!</h1>
+      <p class="sub">Describe it. Get an image.</p>
+
+      <form id="prompt-form" class="prompt-box">
+        <input id="prompt" type="text" placeholder="Describe the image you want" autocomplete="off" maxlength="500" required>
+        <button type="submit" class="send" aria-label="Generate">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/><path d="M4 17v2"/><path d="M5 18H3"/></svg>
+        </button>
+      </form>
+
+      <div class="chips">
+        <button class="suggestion" data-prompt="A lighthouse on a cliff at sunset, waves crashing below">Lighthouse at sunset</button>
+        <button class="suggestion" data-prompt="A cat astronaut floating in space, Earth in the background">Astronaut cat</button>
+        <button class="suggestion" data-prompt="A cozy wooden cabin in a snowy forest at night, warm lights in the windows">Snowy cabin</button>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="feature">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
+        <h3>Seven looks</h3>
+        <p>Realistic, anime, watercolor, pixel art and more. Pick one before you generate.</p>
+      </div>
+      <div class="feature">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+        <h3>One-tap download</h3>
+        <p>Save any image straight to your phone.</p>
+      </div>
+      <div class="feature">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        <h3>Saved gallery</h3>
+        <p>Your recent images are stored in your browser, ready to open again.</p>
+      </div>
+      <div class="feature">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        <h3>Light and dark</h3>
+        <p>Pick a theme. It remembers your choice.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

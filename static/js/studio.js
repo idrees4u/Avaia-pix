@@ -295,11 +295,15 @@ stylesEl.addEventListener("click", (e) => {
 function openSidebar() {
   sidebar.classList.add("open");
   overlay.classList.add("show");
+  openSide.classList.add("is-hidden");
+  openSide.setAttribute("aria-expanded", "true");
 }
 
 function closeSidebar() {
   sidebar.classList.remove("open");
   overlay.classList.remove("show");
+  openSide.classList.remove("is-hidden");
+  openSide.setAttribute("aria-expanded", "false");
 }
 
 openSide.addEventListener("click", openSidebar);

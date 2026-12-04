@@ -151,3 +151,9 @@
   border-radius: 6px;
   cursor: pointer;
 }
+
+/* Main welcome heading: keep its pixel mark quieter than the wordmark. */
+.hero h1 .pixel-mark {
+  width: 0.78em;
+  height: 0.78em;
+}

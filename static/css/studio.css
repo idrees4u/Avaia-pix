@@ -154,6 +154,6 @@
 
 /* Main welcome heading: keep its pixel mark quieter than the wordmark. */
 .hero h1 .pixel-mark {
-  width: 0.78em;
-  height: 0.78em;
+  width: 0.85em;
+  height: 0.85em;
 }

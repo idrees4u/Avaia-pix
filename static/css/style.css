@@ -371,3 +371,144 @@ a.brand { color: inherit; text-decoration: none; }
 @media (min-width: 800px) {
   .menu-btn, .mobile-only { display: none; }
 }
+
+/* Smooth button and theme-toggle motion. */
+.side-btn,
+.icon-btn,
+.btn {
+  transition:
+    transform 360ms cubic-bezier(.22, 1, .36, 1),
+    background-color 280ms ease,
+    color 280ms ease,
+    border-color 280ms ease,
+    box-shadow 360ms ease;
+}
+
+.side-btn:hover,
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.icon-btn:hover {
+  transform: translateY(-2px) scale(1.07);
+}
+
+.side-btn:active,
+.icon-btn:active,
+.btn:active {
+  transform: translateY(0) scale(.94);
+  transition-duration: 110ms;
+}
+
+#theme-toggle {
+  position: relative;
+  padding-left: 38px;
+}
+
+#theme-toggle > svg {
+  position: absolute;
+  top: 50%;
+  left: 10px;
+  display: block;
+  transform: translateY(-50%) scale(1);
+  transform-origin: center;
+  transition:
+    opacity 320ms ease,
+    transform 520ms cubic-bezier(.2, .85, .25, 1.35);
+}
+
+#theme-toggle .icon-moon {
+  opacity: 1;
+  visibility: visible;
+}
+
+#theme-toggle .icon-sun {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-50%) rotate(-135deg) scale(.35);
+}
+
+:root[data-theme="dark"] #theme-toggle .icon-moon {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-50%) rotate(135deg) scale(.35);
+}
+
+:root[data-theme="dark"] #theme-toggle .icon-sun {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(-50%) rotate(0) scale(1);
+}
+
+body.landing #theme-toggle {
+  width: 32px;
+  height: 32px;
+  position: relative;
+  align-items: center;
+  justify-content: center;
+}
+
+body.landing #theme-toggle > svg {
+  left: 50%;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+body.landing #theme-toggle .icon-sun {
+  transform: translate(-50%, -50%) rotate(-135deg) scale(.35);
+}
+
+:root[data-theme="dark"] body.landing #theme-toggle .icon-moon {
+  transform: translate(-50%, -50%) rotate(135deg) scale(.35);
+}
+
+:root[data-theme="dark"] body.landing #theme-toggle .icon-sun {
+  transform: translate(-50%, -50%) rotate(0) scale(1);
+}
+
+/* Hamburger fades out quickly while the sidebar is open. */
+#open-side {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 260ms ease, visibility 0s linear;
+}
+
+#open-side.is-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 260ms ease, visibility 0s linear 260ms;
+}
+
+/* Keep the page palette transition smooth when switching themes. */
+body,
+.sidebar,
+.app,
+.topbar,
+.side-foot,
+.nav,
+.feature,
+.prompt-box {
+  transition:
+    background-color 340ms ease,
+    color 340ms ease,
+    border-color 340ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .side-btn,
+  .icon-btn,
+  .btn,
+  #theme-toggle > svg,
+  #open-side,
+  body,
+  .sidebar,
+  .app,
+  .topbar,
+  .side-foot,
+  .nav,
+  .feature,
+  .prompt-box {
+    animation: none !important;
+    transition: none !important;
+  }
+}

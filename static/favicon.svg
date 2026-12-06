@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Avaia Pix: the pixel-grid mark from the site header, on the site's accent amber.
+       The 3x3 grid is missing its centre square, exactly like the header mark. -->
+  <rect width="64" height="64" rx="14" fill="#F59E0B"/>
+  <g fill="#FFFFFF">
+    <rect x="7" y="7" width="13" height="13"/>
+    <rect x="25" y="7" width="13" height="13"/>
+    <rect x="43" y="7" width="13" height="13"/>
+    <rect x="7" y="25" width="13" height="13"/>
+    <rect x="43" y="25" width="13" height="13"/>
+    <rect x="7" y="43" width="13" height="13"/>
+    <rect x="25" y="43" width="13" height="13"/>
+    <rect x="43" y="43" width="13" height="13"/>
+  </g>
+</svg>

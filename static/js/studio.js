@@ -241,6 +241,7 @@ async function generate(prompt, styleKey) {
     saveItem(item);
     show(item);
     promptInput.value = "";
+    promptInput.style.height = "auto";
   } catch (err) {
     showError(
       err instanceof TypeError
@@ -252,6 +253,16 @@ async function generate(prompt, styleKey) {
   busy = false;
   genBtn.disabled = false;
 }
+
+/* The prompt box is a <textarea>, so Enter inserts a new line by
+   default — it never generates. Generating happens only from the
+   generate button (form submit). The box grows with the text, up
+   to about 6 lines, then scrolls inside itself. */
+function autoGrow() {
+  promptInput.style.height = "auto";
+  promptInput.style.height = Math.min(promptInput.scrollHeight, 160) + "px";
+}
+promptInput.addEventListener("input", autoGrow);
 
 form.addEventListener("submit", (e) => {
   e.preventDefault();

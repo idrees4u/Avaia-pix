@@ -301,22 +301,28 @@ a.brand { color: inherit; text-decoration: none; }
 /* Composer */
 .composer {
   display: flex;
+  align-items: flex-end;
   gap: 8px;
   padding: 12px max(16px, calc((100% - 760px) / 2));
   border-top: 1px solid var(--border);
 }
 
-.composer input {
+.composer textarea {
   flex: 1;
   min-width: 0;
+  min-height: 46px;
+  max-height: 160px;
   padding: 11px 14px;
   font: inherit;
+  line-height: 1.5;
   color: var(--text);
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 8px;
+  resize: none;
+  overflow-y: auto;
 }
-.composer input:focus {
+.composer textarea:focus {
   outline: 2px solid var(--primary);
   outline-offset: -1px;
   border-color: var(--primary);
@@ -325,6 +331,9 @@ a.brand { color: inherit; text-decoration: none; }
 .send {
   display: flex;
   align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  height: 46px;
   padding: 0 14px;
   color: #fff;
   background: var(--primary);

@@ -242,6 +242,7 @@ async function generate(prompt, styleKey) {
     show(item);
     promptInput.value = "";
     promptInput.style.height = "auto";
+    promptInput.style.overflowY = "hidden";
   } catch (err) {
     showError(
       err instanceof TypeError
@@ -261,6 +262,9 @@ async function generate(prompt, styleKey) {
 function autoGrow() {
   promptInput.style.height = "auto";
   promptInput.style.height = Math.min(promptInput.scrollHeight, 160) + "px";
+  /* Only show the scrollbar once the text is tall enough to
+     actually scroll — otherwise it sits there on an empty box. */
+  promptInput.style.overflowY = promptInput.scrollHeight > 160 ? "auto" : "hidden";
 }
 promptInput.addEventListener("input", autoGrow);
 

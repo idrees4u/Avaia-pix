@@ -320,7 +320,7 @@ a.brand { color: inherit; text-decoration: none; }
   border: 1px solid var(--border);
   border-radius: 8px;
   resize: none;
-  overflow-y: auto;
+  overflow-y: hidden;
 }
 .composer textarea:focus {
   outline: 2px solid var(--primary);
